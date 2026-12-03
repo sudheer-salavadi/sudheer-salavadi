@@ -43,12 +43,12 @@ text{font-family:VT,ui-monospace,Menlo,monospace;fill:#141414}
 <rect class="eq" style="animation-duration:1.84s;animation-delay:-0.58s" x="252.1" y="139.9" width="50.4" height="122.1" fill="#F05138"/>
 <rect class="eq" style="animation-duration:2.21s;animation-delay:-0.87s" x="333.5" y="170.6" width="50.4" height="91.4" fill="#A97BFF"/>
 <rect class="eq" style="animation-duration:1.10s;animation-delay:-1.16s" x="414.8" y="214.1" width="50.4" height="47.9" fill="#f1e05a"/>
-<rect class="eq" style="animation-duration:1.47s;animation-delay:-1.45s" x="496.1" y="216.9" width="50.4" height="45.1" fill="#3572A5"/>
+<rect class="eq" style="animation-duration:1.47s;animation-delay:-1.45s" x="496.1" y="217.0" width="50.4" height="45.0" fill="#3572A5"/>
 <rect class="eq" style="animation-duration:1.84s;animation-delay:-1.74s" x="577.5" y="228.8" width="50.4" height="33.2" fill="#438eff"/>
 <rect class="eq" style="animation-duration:2.21s;animation-delay:-2.03s" x="658.8" y="236.6" width="50.4" height="25.4" fill="#e34c26"/>
 <rect class="eq" style="animation-duration:1.10s;animation-delay:-2.32s" x="740.1" y="234.8" width="50.4" height="27.2" fill="#b0b0b0"/></g></g>
 <rect x="89.5" y="85.0" width="50.4" height="2" fill="#141414" opacity=".85"/>
-<text x="114.66666666666666" y="78.0" font-size="20" text-anchor="middle">38.2<tspan class="dim">%</tspan></text>
+<text x="114.66666666666666" y="78.0" font-size="20" text-anchor="middle">38.3<tspan class="dim">%</tspan></text>
 <rect x="170.8" y="126.2" width="50.4" height="2" fill="#141414" opacity=".85"/>
 <text x="196" y="119.2" font-size="20" text-anchor="middle">21.9<tspan class="dim">%</tspan></text>
 <rect x="252.1" y="132.9" width="50.4" height="2" fill="#141414" opacity=".85"/>
@@ -57,8 +57,8 @@ text{font-family:VT,ui-monospace,Menlo,monospace;fill:#141414}
 <text x="358.66666666666663" y="156.6" font-size="20" text-anchor="middle">11.1<tspan class="dim">%</tspan></text>
 <rect x="414.8" y="207.1" width="50.4" height="2" fill="#141414" opacity=".85"/>
 <text x="440" y="200.1" font-size="20" text-anchor="middle">3.0<tspan class="dim">%</tspan></text>
-<rect x="496.1" y="209.9" width="50.4" height="2" fill="#141414" opacity=".85"/>
-<text x="521.3333333333333" y="202.9" font-size="20" text-anchor="middle">2.7<tspan class="dim">%</tspan></text>
+<rect x="496.1" y="210.0" width="50.4" height="2" fill="#141414" opacity=".85"/>
+<text x="521.3333333333333" y="203.0" font-size="20" text-anchor="middle">2.7<tspan class="dim">%</tspan></text>
 <rect x="577.5" y="221.8" width="50.4" height="2" fill="#141414" opacity=".85"/>
 <text x="602.6666666666666" y="214.8" font-size="20" text-anchor="middle">1.5<tspan class="dim">%</tspan></text>
 <rect x="658.8" y="229.6" width="50.4" height="2" fill="#141414" opacity=".85"/>
