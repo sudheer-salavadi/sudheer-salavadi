@@ -30,7 +30,7 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#e8eaed}
 <text x="50" y="98" font-size="15">TypeScript</text>
 <rect x="220" y="90" width="400" height="6" fill="#21262d"/>
 <rect x="220" y="90" width="400.0" height="6" fill="#3dff9a" opacity="1"/>
-<text x="700" y="98" font-size="14" text-anchor="end" class="b">38.7<tspan class="dim" font-weight="400">%</tspan></text>
+<text x="700" y="98" font-size="14" text-anchor="end" class="b">38.8<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="98" font-size="12" text-anchor="end" class="dim">21 repos</text>
 </g>
 <g class="ln " style="animation-delay:0.33s">
@@ -61,7 +61,7 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#e8eaed}
 <rect x="32" y="209" width="8" height="8" fill="#f1e05a"/>
 <text x="50" y="218" font-size="15">JavaScript</text>
 <rect x="220" y="210" width="400" height="6" fill="#21262d"/>
-<rect x="220" y="210" width="31.2" height="6" fill="#e8eaed" opacity="0.7"/>
+<rect x="220" y="210" width="30.7" height="6" fill="#e8eaed" opacity="0.7"/>
 <text x="700" y="218" font-size="14" text-anchor="end" class="b">3.0<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="218" font-size="12" text-anchor="end" class="dim">3 repos</text>
 </g>
