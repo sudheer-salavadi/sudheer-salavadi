@@ -67,19 +67,11 @@ ${body}
 `;
 }
 
-export function heroCard(t, { name, tagline, date }) {
-  const h = 210;
+export function heroCard(t, { name, date }) {
+  const h = 152;
   const mon = date.toLocaleString("en-US", { month: "short", timeZone: "UTC" }).toUpperCase();
   const stamp = `${String(date.getUTCDate()).padStart(2, "0")} ${mon} ${date.getUTCFullYear()}`;
-  const steps = ["github.activity", "analyze.commits", "scan.languages", "detect.deploys"];
-  let x = PAD;
-  const stepRow = steps
-    .map((s, i) => {
-      const out = `<g ${ln(3 + i)}>${check(t, x, 180)}<text x="${x + 16}" y="180" font-size="13" class="dim">${s}</text></g>`;
-      x += 16 + s.length * 13 * CW + 24;
-      return out;
-    })
-    .join("\n");
+  const curX = PAD - 3 + name.length * 48 * CW + 8;
 
   return `${open(t, h, name)}
 <g ${ln(0)}>
@@ -88,9 +80,7 @@ export function heroCard(t, { name, tagline, date }) {
 <line x1="${PAD}" y1="60.5" x2="${W - PAD}" y2="60.5" stroke="${t.grid}"/>
 </g>
 <text ${ln(1, "b")} x="${PAD - 3}" y="118" font-size="48">${esc(name)}</text>
-<text ${ln(2, "dim cap")} x="${PAD}" y="146" font-size="13">${esc(tagline)}</text>
-${stepRow}
-<rect class="cur" x="${x}" y="168" width="8" height="15" fill="${t.accent}"/>
+<rect class="cur" x="${curX.toFixed(1)}" y="84" width="16" height="36" fill="${t.accent}"/>
 </svg>
 `;
 }
