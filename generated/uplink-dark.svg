@@ -11,8 +11,6 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#e8eaed}
 .cap{letter-spacing:.08em}
 .ln{animation:in .3s ease-out both}
 @keyframes in{from{opacity:0}}
-.cur{animation:blink 1.1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </defs>
