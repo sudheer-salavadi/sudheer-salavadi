@@ -1,9 +1,4 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="generated/hero-dark.svg" />
-  <img src="generated/hero-light.svg" alt="Sudheer Salavadi" width="100%" />
-</picture>
-
-<picture>
   <source media="(prefers-color-scheme: dark)" srcset="generated/stats-dark.svg" />
   <img src="generated/stats-light.svg" alt="GitHub activity" width="100%" />
 </picture>

@@ -1,7 +1,7 @@
 // GH_TOKEN needs repo + read:org scopes
 
 import { mkdir, writeFile, readFile, rm } from "node:fs/promises";
-import { THEMES, heroCard, statsCard, timeCard, uplinkCard, languagesCard } from "./cards.mjs";
+import { THEMES, statsCard, timeCard, uplinkCard, languagesCard } from "./cards.mjs";
 
 const TOKEN = process.env.GH_TOKEN;
 if (!TOKEN) throw new Error("GH_TOKEN is required");
@@ -225,7 +225,6 @@ const targets = await fetchDeployTargets(repos);
 const now = new Date();
 
 const cards = {
-  hero: (t) => heroCard(t, { ...config.hero, date: now }),
   stats: (t) =>
     statsCard(t, {
       contributions: activity.contributions,

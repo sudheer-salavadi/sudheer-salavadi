@@ -1,7 +1,4 @@
 {
-  "hero": {
-    "name": "SUDHEER SALAVADI"
-  },
   "timezone": "America/New_York",
   "topLanguages": 8,
   "excludeRepos": ["sudheer-salavadi/aqi"],

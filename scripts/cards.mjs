@@ -42,8 +42,6 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:${t.fg}}
 .cap{letter-spacing:.08em}
 .ln{animation:in .3s ease-out both}
 @keyframes in{from{opacity:0}}
-.cur{animation:blink 1.1s steps(1) infinite}
-@keyframes blink{50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </defs>
@@ -63,24 +61,6 @@ ${check(t, W - PAD - statusW - 18, 42)}
 <line x1="${PAD}" y1="60.5" x2="${W - PAD}" y2="60.5" stroke="${t.grid}"/>
 </g>
 ${body}
-</svg>
-`;
-}
-
-export function heroCard(t, { name, date }) {
-  const h = 152;
-  const mon = date.toLocaleString("en-US", { month: "short", timeZone: "UTC" }).toUpperCase();
-  const stamp = `${String(date.getUTCDate()).padStart(2, "0")} ${mon} ${date.getUTCFullYear()}`;
-  const curX = PAD - 3 + name.length * 48 * CW + 8;
-
-  return `${open(t, h, name)}
-<g ${ln(0)}>
-<text x="${PAD}" y="42" font-size="14" class="dim">~/profile <tspan class="acc">›</tspan> <tspan fill="${t.fg}">agent run --user ${esc(name.toLowerCase().replace(/\s+/g, "-"))}</tspan></text>
-<text x="${W - PAD}" y="42" font-size="13" text-anchor="end" class="dim">${stamp}</text>
-<line x1="${PAD}" y1="60.5" x2="${W - PAD}" y2="60.5" stroke="${t.grid}"/>
-</g>
-<text ${ln(1, "b")} x="${PAD - 3}" y="118" font-size="48">${esc(name)}</text>
-<rect class="cur" x="${curX.toFixed(1)}" y="84" width="16" height="36" fill="${t.accent}"/>
 </svg>
 `;
 }
