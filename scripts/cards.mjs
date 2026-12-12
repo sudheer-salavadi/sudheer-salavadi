@@ -116,7 +116,7 @@ export function statsCard(t, s) {
 }
 
 const DAYS = ["MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN"];
-const hh = (h) => `${String(h).padStart(2, "0")}:00`;
+const hh = (h) => `${h % 12 || 12} ${h < 12 ? "AM" : "PM"}`;
 
 export function timeCard(t, { grid, timeZone }) {
   const hours = Array.from({ length: 24 }, (_, i) => grid.reduce((s, row) => s + row[i], 0));
@@ -155,7 +155,7 @@ export function timeCard(t, { grid, timeZone }) {
     .join("\n");
   const axisY = gy + 7 * py + 12;
   const axis = Array.from({ length: 8 }, (_, i) => i * 3)
-    .map((hr) => `<text x="${(gx + hr * px).toFixed(1)}" y="${axisY}" font-size="11" class="dim">${String(hr).padStart(2, "0")}</text>`)
+    .map((hr) => `<text x="${(gx + hr * px).toFixed(1)}" y="${axisY}" font-size="11" class="dim">${hh(hr)}</text>`)
     .join("");
   const sumY = axisY + 44;
   const h = sumY + 30;
