@@ -35,7 +35,7 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#141414}
 <rect x="32" y="119" width="8" height="8" fill="#00ADD8"/>
 <text x="50" y="128" font-size="15">Go</text>
 <rect x="220" y="120" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="120" width="224.8" height="6" fill="#141414" opacity="0.7"/>
+<rect x="220" y="120" width="224.7" height="6" fill="#141414" opacity="0.7"/>
 <text x="700" y="128" font-size="14" text-anchor="end" class="b">21.8<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="128" font-size="12" text-anchor="end" class="dim">1 repo</text>
 </g>
@@ -43,7 +43,7 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#141414}
 <rect x="32" y="149" width="8" height="8" fill="#F05138"/>
 <text x="50" y="158" font-size="15">Swift</text>
 <rect x="220" y="150" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="150" width="202.1" height="6" fill="#141414" opacity="0.7"/>
+<rect x="220" y="150" width="202.0" height="6" fill="#141414" opacity="0.7"/>
 <text x="700" y="158" font-size="14" text-anchor="end" class="b">19.6<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="158" font-size="12" text-anchor="end" class="dim">4 repos</text>
 </g>
@@ -51,7 +51,7 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#141414}
 <rect x="32" y="179" width="8" height="8" fill="#A97BFF"/>
 <text x="50" y="188" font-size="15">Kotlin</text>
 <rect x="220" y="180" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="180" width="113.3" height="6" fill="#141414" opacity="0.7"/>
+<rect x="220" y="180" width="113.2" height="6" fill="#141414" opacity="0.7"/>
 <text x="700" y="188" font-size="14" text-anchor="end" class="b">11.0<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="188" font-size="12" text-anchor="end" class="dim">2 repos</text>
 </g>
