@@ -28,30 +28,30 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#141414}
 <text x="50" y="98" font-size="15">TypeScript</text>
 <rect x="220" y="90" width="400" height="6" fill="#e6e6e6"/>
 <rect x="220" y="90" width="400.0" height="6" fill="#141414" opacity="1"/>
-<text x="700" y="98" font-size="14" text-anchor="end" class="b">38.8<tspan class="dim" font-weight="400">%</tspan></text>
+<text x="700" y="98" font-size="14" text-anchor="end" class="b">38.9<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="98" font-size="12" text-anchor="end" class="dim">21 repos</text>
 </g>
 <g class="ln " style="animation-delay:0.33s">
 <rect x="32" y="119" width="8" height="8" fill="#00ADD8"/>
 <text x="50" y="128" font-size="15">Go</text>
 <rect x="220" y="120" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="120" width="224.0" height="6" fill="#141414" opacity="0.7"/>
-<text x="700" y="128" font-size="14" text-anchor="end" class="b">21.8<tspan class="dim" font-weight="400">%</tspan></text>
+<rect x="220" y="120" width="223.6" height="6" fill="#141414" opacity="0.7"/>
+<text x="700" y="128" font-size="14" text-anchor="end" class="b">21.7<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="128" font-size="12" text-anchor="end" class="dim">1 repo</text>
 </g>
 <g class="ln " style="animation-delay:0.42s">
 <rect x="32" y="149" width="8" height="8" fill="#F05138"/>
 <text x="50" y="158" font-size="15">Swift</text>
 <rect x="220" y="150" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="150" width="201.4" height="6" fill="#141414" opacity="0.7"/>
-<text x="700" y="158" font-size="14" text-anchor="end" class="b">19.6<tspan class="dim" font-weight="400">%</tspan></text>
+<rect x="220" y="150" width="201.0" height="6" fill="#141414" opacity="0.7"/>
+<text x="700" y="158" font-size="14" text-anchor="end" class="b">19.5<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="158" font-size="12" text-anchor="end" class="dim">4 repos</text>
 </g>
 <g class="ln " style="animation-delay:0.51s">
 <rect x="32" y="179" width="8" height="8" fill="#A97BFF"/>
 <text x="50" y="188" font-size="15">Kotlin</text>
 <rect x="220" y="180" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="180" width="112.9" height="6" fill="#141414" opacity="0.7"/>
+<rect x="220" y="180" width="112.7" height="6" fill="#141414" opacity="0.7"/>
 <text x="700" y="188" font-size="14" text-anchor="end" class="b">11.0<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="188" font-size="12" text-anchor="end" class="dim">2 repos</text>
 </g>
@@ -75,7 +75,7 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#141414}
 <rect x="32" y="269" width="8" height="8" fill="#438eff"/>
 <text x="50" y="278" font-size="15">Obj-C</text>
 <rect x="220" y="270" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="270" width="14.9" height="6" fill="#141414" opacity="0.7"/>
+<rect x="220" y="270" width="14.8" height="6" fill="#141414" opacity="0.7"/>
 <text x="700" y="278" font-size="14" text-anchor="end" class="b">1.4<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="278" font-size="12" text-anchor="end" class="dim">1 repo</text>
 </g>
