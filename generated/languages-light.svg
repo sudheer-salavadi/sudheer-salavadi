@@ -28,14 +28,14 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#141414}
 <text x="50" y="98" font-size="15">TypeScript</text>
 <rect x="220" y="90" width="400" height="6" fill="#e6e6e6"/>
 <rect x="220" y="90" width="400.0" height="6" fill="#141414" opacity="1"/>
-<text x="700" y="98" font-size="14" text-anchor="end" class="b">38.9<tspan class="dim" font-weight="400">%</tspan></text>
+<text x="700" y="98" font-size="14" text-anchor="end" class="b">39.1<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="98" font-size="12" text-anchor="end" class="dim">21 repos</text>
 </g>
 <g class="ln " style="animation-delay:0.33s">
 <rect x="32" y="119" width="8" height="8" fill="#00ADD8"/>
 <text x="50" y="128" font-size="15">Go</text>
 <rect x="220" y="120" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="120" width="223.6" height="6" fill="#141414" opacity="0.7"/>
+<rect x="220" y="120" width="221.4" height="6" fill="#141414" opacity="0.7"/>
 <text x="700" y="128" font-size="14" text-anchor="end" class="b">21.7<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="128" font-size="12" text-anchor="end" class="dim">1 repo</text>
 </g>
@@ -43,7 +43,7 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#141414}
 <rect x="32" y="149" width="8" height="8" fill="#F05138"/>
 <text x="50" y="158" font-size="15">Swift</text>
 <rect x="220" y="150" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="150" width="201.0" height="6" fill="#141414" opacity="0.7"/>
+<rect x="220" y="150" width="199.0" height="6" fill="#141414" opacity="0.7"/>
 <text x="700" y="158" font-size="14" text-anchor="end" class="b">19.5<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="158" font-size="12" text-anchor="end" class="dim">4 repos</text>
 </g>
@@ -51,15 +51,15 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#141414}
 <rect x="32" y="179" width="8" height="8" fill="#A97BFF"/>
 <text x="50" y="188" font-size="15">Kotlin</text>
 <rect x="220" y="180" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="180" width="112.7" height="6" fill="#141414" opacity="0.7"/>
-<text x="700" y="188" font-size="14" text-anchor="end" class="b">11.0<tspan class="dim" font-weight="400">%</tspan></text>
+<rect x="220" y="180" width="111.6" height="6" fill="#141414" opacity="0.7"/>
+<text x="700" y="188" font-size="14" text-anchor="end" class="b">10.9<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="188" font-size="12" text-anchor="end" class="dim">2 repos</text>
 </g>
 <g class="ln " style="animation-delay:0.60s">
 <rect x="32" y="209" width="8" height="8" fill="#f1e05a"/>
 <text x="50" y="218" font-size="15">JavaScript</text>
 <rect x="220" y="210" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="210" width="30.5" height="6" fill="#141414" opacity="0.7"/>
+<rect x="220" y="210" width="30.2" height="6" fill="#141414" opacity="0.7"/>
 <text x="700" y="218" font-size="14" text-anchor="end" class="b">3.0<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="218" font-size="12" text-anchor="end" class="dim">3 repos</text>
 </g>
@@ -67,15 +67,15 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#141414}
 <rect x="32" y="239" width="8" height="8" fill="#3572A5"/>
 <text x="50" y="248" font-size="15">Python</text>
 <rect x="220" y="240" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="240" width="27.4" height="6" fill="#141414" opacity="0.7"/>
-<text x="700" y="248" font-size="14" text-anchor="end" class="b">2.7<tspan class="dim" font-weight="400">%</tspan></text>
+<rect x="220" y="240" width="27.1" height="6" fill="#141414" opacity="0.7"/>
+<text x="700" y="248" font-size="14" text-anchor="end" class="b">2.6<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="248" font-size="12" text-anchor="end" class="dim">—</text>
 </g>
 <g class="ln " style="animation-delay:0.78s">
 <rect x="32" y="269" width="8" height="8" fill="#438eff"/>
 <text x="50" y="278" font-size="15">Obj-C</text>
 <rect x="220" y="270" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="270" width="14.8" height="6" fill="#141414" opacity="0.7"/>
+<rect x="220" y="270" width="14.7" height="6" fill="#141414" opacity="0.7"/>
 <text x="700" y="278" font-size="14" text-anchor="end" class="b">1.4<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="278" font-size="12" text-anchor="end" class="dim">1 repo</text>
 </g>
@@ -83,7 +83,7 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#141414}
 <rect x="32" y="299" width="8" height="8" fill="#e34c26"/>
 <text x="50" y="308" font-size="15">HTML</text>
 <rect x="220" y="300" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="300" width="8.7" height="6" fill="#141414" opacity="0.7"/>
+<rect x="220" y="300" width="8.6" height="6" fill="#141414" opacity="0.7"/>
 <text x="700" y="308" font-size="14" text-anchor="end" class="b">0.8<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="308" font-size="12" text-anchor="end" class="dim">4 repos</text>
 </g>
@@ -91,7 +91,7 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#141414}
 <rect x="32" y="329" width="8" height="8" fill="#e6e6e6"/>
 <text x="50" y="338" font-size="15">Other</text>
 <rect x="220" y="330" width="400" height="6" fill="#e6e6e6"/>
-<rect x="220" y="330" width="10.0" height="6" fill="#141414" opacity="0.7"/>
+<rect x="220" y="330" width="9.9" height="6" fill="#141414" opacity="0.7"/>
 <text x="700" y="338" font-size="14" text-anchor="end" class="b">1.0<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="338" font-size="12" text-anchor="end" class="dim">—</text>
 </g>
