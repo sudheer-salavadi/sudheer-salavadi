@@ -18,7 +18,7 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#e8eaed}
 <g class="ln " style="animation-delay:0.15s">
 <path d="M32,32 l7,5 l-7,5z" fill="#3dff9a"/>
 <text x="48" y="42" font-size="15" class="b">scan.languages</text>
-<text x="183.0" y="42" font-size="15" class="dim">{ repos: 41, by: bytes }</text>
+<text x="183.0" y="42" font-size="15" class="dim">{ repos: 42, by: bytes }</text>
 <path d="M758.8,37 l3.5,3.5 l6.5,-8" fill="none" stroke="#3dff9a" stroke-width="1.8" stroke-linecap="square"/>
 <text x="808" y="42" font-size="13" text-anchor="end" class="dim">done</text>
 <line x1="32" y1="60.5" x2="808" y2="60.5" stroke="#21262d"/>
@@ -83,15 +83,15 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#e8eaed}
 <rect x="32" y="299" width="8" height="8" fill="#e34c26"/>
 <text x="50" y="308" font-size="15">HTML</text>
 <rect x="220" y="300" width="400" height="6" fill="#21262d"/>
-<rect x="220" y="300" width="8.6" height="6" fill="#e8eaed" opacity="0.7"/>
-<text x="700" y="308" font-size="14" text-anchor="end" class="b">0.8<tspan class="dim" font-weight="400">%</tspan></text>
-<text x="808" y="308" font-size="12" text-anchor="end" class="dim">4 repos</text>
+<rect x="220" y="300" width="9.2" height="6" fill="#e8eaed" opacity="0.7"/>
+<text x="700" y="308" font-size="14" text-anchor="end" class="b">0.9<tspan class="dim" font-weight="400">%</tspan></text>
+<text x="808" y="308" font-size="12" text-anchor="end" class="dim">5 repos</text>
 </g>
 <g class="ln " style="animation-delay:0.96s">
 <rect x="32" y="329" width="8" height="8" fill="#21262d"/>
 <text x="50" y="338" font-size="15">Other</text>
 <rect x="220" y="330" width="400" height="6" fill="#21262d"/>
-<rect x="220" y="330" width="9.8" height="6" fill="#e8eaed" opacity="0.7"/>
+<rect x="220" y="330" width="9.9" height="6" fill="#e8eaed" opacity="0.7"/>
 <text x="700" y="338" font-size="14" text-anchor="end" class="b">1.0<tspan class="dim" font-weight="400">%</tspan></text>
 <text x="808" y="338" font-size="12" text-anchor="end" class="dim">—</text>
 </g>

@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="312" viewBox="0 0 840 312" role="img" aria-label="Deploy targets">
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="342" viewBox="0 0 840 342" role="img" aria-label="Deploy targets">
 <title>Deploy targets</title>
 <defs>
 <style>
@@ -14,13 +14,13 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#141414}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}
 </style>
 </defs>
-<rect width="840" height="312" fill="#ffffff"/>
+<rect width="840" height="342" fill="#ffffff"/>
 <g class="ln " style="animation-delay:0.15s">
 <path d="M32,32 l7,5 l-7,5z" fill="#141414"/>
 <text x="48" y="42" font-size="15" class="b">detect.deploys</text>
-<text x="183.0" y="42" font-size="15" class="dim">{ repos: 41 }</text>
+<text x="183.0" y="42" font-size="15" class="dim">{ repos: 42 }</text>
 <path d="M719.8,37 l3.5,3.5 l6.5,-8" fill="none" stroke="#1a7f37" stroke-width="1.8" stroke-linecap="square"/>
-<text x="808" y="42" font-size="13" text-anchor="end" class="dim">7 targets</text>
+<text x="808" y="42" font-size="13" text-anchor="end" class="dim">8 targets</text>
 <line x1="32" y1="60.5" x2="808" y2="60.5" stroke="#e6e6e6"/>
 </g>
 <g class="ln " style="animation-delay:0.24s">
@@ -78,5 +78,13 @@ text{font-family:JB,ui-monospace,Menlo,monospace;fill:#141414}
 <text x="300" y="278" font-size="12" class="dim">cluster</text>
 <rect x="470" y="268" width="12" height="10" fill="#141414" opacity="0.8"/><rect x="486" y="268" width="12" height="10" fill="#141414" opacity="0.8"/><rect x="502" y="268" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="518" y="268" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="534" y="268" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="550" y="268" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="566" y="268" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="582" y="268" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="598" y="268" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="614" y="268" width="12" height="10" fill="#e6e6e6" opacity="1"/>
 <text x="808" y="278" font-size="14" text-anchor="end" class="b">1<tspan class="dim" font-weight="400"> repo</tspan></text>
+</g>
+<g class="ln " style="animation-delay:0.87s">
+<path d="M32,303 l3.5,3.5 l6.5,-8" fill="none" stroke="#1a7f37" stroke-width="1.8" stroke-linecap="square"/>
+<rect x="52" y="299" width="8" height="8" fill="#141414"/>
+<text x="70" y="308" font-size="15">GitHub Pages</text>
+<text x="300" y="308" font-size="12" class="dim">static</text>
+<rect x="470" y="298" width="12" height="10" fill="#141414" opacity="0.8"/><rect x="486" y="298" width="12" height="10" fill="#141414" opacity="0.8"/><rect x="502" y="298" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="518" y="298" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="534" y="298" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="550" y="298" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="566" y="298" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="582" y="298" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="598" y="298" width="12" height="10" fill="#e6e6e6" opacity="1"/><rect x="614" y="298" width="12" height="10" fill="#e6e6e6" opacity="1"/>
+<text x="808" y="308" font-size="14" text-anchor="end" class="b">1<tspan class="dim" font-weight="400"> repo</tspan></text>
 </g>
 </svg>
